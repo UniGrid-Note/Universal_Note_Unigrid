@@ -1,14 +1,5 @@
 # Universal Note (UniGrid)
 
-<p align="center">
-  <a href="mailto:support.unigrid@gmail.com" title="support.unigrid@gmail.com"><img src="./assets/icons/mail.svg" width="34" height="34" alt="Email"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.facebook.com/app.unigrid/" title="Facebook"><img src="./assets/icons/facebook.svg" width="34" height="34" alt="Facebook"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/unigrid.app/" title="Instagram"><img src="./assets/icons/instagram.svg" width="34" height="34" alt="Instagram"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/company/unigrid-app/" title="LinkedIn"><img src="./assets/icons/linkedin.svg" width="34" height="34" alt="LinkedIn"></a>
-</p>
-
----
-
 ## About The Project
 
 **Universal Note (UniGrid)** is an academic note-sharing and collaborative study platform. Designed as a unified, cross-platform ecosystem (**Web**, **Android**, and **iOS**), it enables students and educators across the country to seamlessly share, read, and interact with academic notes and past exam question papers while upholding state-of-the-art DRM and content-protection standards.
@@ -218,6 +209,8 @@ Proprietary & Confidential. All rights reserved by UniGrid.
 
 <p align="center">
   <a href="mailto:support.unigrid@gmail.com" title="support.unigrid@gmail.com"><img src="./assets/icons/mail.svg" width="34" height="34" alt="Email"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://unigrid.netlify.app/" title="Web App"><img src="./assets/icons/web.svg" width="34" height="34" alt="Web App"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://play.google.com/store/apps/details?id=com.unigrid.app" title="Google Play Store"><img src="./assets/icons/playstore.svg" width="34" height="34" alt="Play Store"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.facebook.com/app.unigrid/" title="Facebook"><img src="./assets/icons/facebook.svg" width="34" height="34" alt="Facebook"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/unigrid.app/" title="Instagram"><img src="./assets/icons/instagram.svg" width="34" height="34" alt="Instagram"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/company/unigrid-app/" title="LinkedIn"><img src="./assets/icons/linkedin.svg" width="34" height="34" alt="LinkedIn"></a>
