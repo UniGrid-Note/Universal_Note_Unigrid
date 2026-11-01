@@ -1,12 +1,10 @@
 # Universal Note (UniGrid)
 
 <p align="center">
-  <a href="https://unigrid.netlify.app/" title="Web App"><img src="https://img.shields.io/badge/-white?style=social&logo=googlechrome" alt="Web App"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.unigrid.app" title="Google Play"><img src="https://img.shields.io/badge/-white?style=social&logo=googleplay" alt="Google Play"></a>
-  <a href="https://info-unigrid.netlify.app/" title="Info Portal"><img src="https://img.shields.io/badge/-white?style=social&logo=readme" alt="Info Portal"></a>
-  <a href="https://www.facebook.com/app.unigrid/" title="Facebook"><img src="https://img.shields.io/badge/-white?style=social&logo=facebook" alt="Facebook"></a>
-  <a href="https://www.instagram.com/unigrid.app/" title="Instagram"><img src="https://img.shields.io/badge/-white?style=social&logo=instagram" alt="Instagram"></a>
-  <a href="https://www.linkedin.com/company/unigrid-app/" title="LinkedIn"><img src="https://img.shields.io/badge/-white?style=social&logo=linkedin" alt="LinkedIn"></a>
+  <a href="mailto:support.unigrid@gmail.com" title="support.unigrid@gmail.com"><img src="./assets/icons/mail.svg" width="34" height="34" alt="Email"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/app.unigrid/" title="Facebook"><img src="./assets/icons/facebook.svg" width="34" height="34" alt="Facebook"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/unigrid.app/" title="Instagram"><img src="./assets/icons/instagram.svg" width="34" height="34" alt="Instagram"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/unigrid-app/" title="LinkedIn"><img src="./assets/icons/linkedin.svg" width="34" height="34" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -191,6 +189,7 @@ graph TD
 - **Main Web App**: [unigrid.netlify.app](https://unigrid.netlify.app/)
 - **Information Portal**: [info-unigrid.netlify.app](https://info-unigrid.netlify.app/)
 - **Mobile App**: [UniGrid on Google Play Store](https://play.google.com/store/apps/details?id=com.unigrid.app)
+- **Official Email**: [support.unigrid@gmail.com](mailto:support.unigrid@gmail.com)
 - **Community & Socials**:
   - Facebook: [fb.com/app.unigrid](https://www.facebook.com/app.unigrid/)
   - Instagram: [@unigrid.app](https://www.instagram.com/unigrid.app/)
@@ -214,3 +213,12 @@ graph TD
 
 ## License
 Proprietary & Confidential. All rights reserved by UniGrid.
+
+---
+
+<p align="center">
+  <a href="mailto:support.unigrid@gmail.com" title="support.unigrid@gmail.com"><img src="./assets/icons/mail.svg" width="34" height="34" alt="Email"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/app.unigrid/" title="Facebook"><img src="./assets/icons/facebook.svg" width="34" height="34" alt="Facebook"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/unigrid.app/" title="Instagram"><img src="./assets/icons/instagram.svg" width="34" height="34" alt="Instagram"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/unigrid-app/" title="LinkedIn"><img src="./assets/icons/linkedin.svg" width="34" height="34" alt="LinkedIn"></a>
+</p>
