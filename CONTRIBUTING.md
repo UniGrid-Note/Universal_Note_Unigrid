@@ -8,14 +8,15 @@ To maintain high code quality, prevent data leakage, and ensure seamless continu
 
 ## Table of Contents
 1. [Core Golden Rules](#1-core-golden-rules)
-2. [Initial Setup: Forking & Cloning](#2-initial-setup-forking--cloning)
-3. [Configuring Upstream Sync](#3-configuring-upstream-sync)
-4. [Branching Workflow](#4-branching-workflow)
-5. [Commit Message Standards (Conventional Commits)](#5-commit-message-standards-conventional-commits)
-6. [Opening a Pull Request (PR)](#6-opening-a-pull-request-pr)
-7. [Code Review & Merging Process](#7-code-review--merging-process)
-8. [Code Continuity & Knowledge Sharing](#8-code-continuity--knowledge-sharing)
-9. [Troubleshooting & Git FAQs](#9-troubleshooting--git-faqs)
+2. [Visual Workflow Flowchart](#2-visual-workflow-flowchart)
+3. [Initial Setup: Forking & Cloning](#3-initial-setup-forking--cloning)
+4. [Configuring Upstream Sync](#4-configuring-upstream-sync)
+5. [Branching Workflow](#5-branching-workflow)
+6. [Commit Message Standards (Conventional Commits)](#6-commit-message-standards-conventional-commits)
+7. [Opening a Pull Request (PR)](#7-opening-a-pull-request-pr)
+8. [Code Review & Merging Process](#8-code-review--merging-process)
+9. [Code Continuity & Knowledge Sharing](#9-code-continuity--knowledge-sharing)
+10. [Troubleshooting & Git FAQs](#10-troubleshooting--git-faqs)
 
 ---
 
@@ -29,7 +30,55 @@ To maintain high code quality, prevent data leakage, and ensure seamless continu
 
 ---
 
-## 2. Initial Setup: Forking & Cloning
+## 2. Visual Workflow Flowchart
+
+Below is the complete lifecycle of how code travels from your computer into the production `main` branch:
+
+```mermaid
+flowchart TD
+    subgraph GitHubOrg["1. GitHub Organization (UniGrid-Note)"]
+        MAIN["Main Repository<br/><b>Universal_Note_Unigrid:main</b><br/><i>(Production / Protected)</i>"]
+    end
+
+    subgraph DevFork["2. Developer's Private Fork"]
+        FORK["Personal Fork<br/><b>your-username/Universal_Note_Unigrid</b><br/><i>(100% Private)</i>"]
+    end
+
+    subgraph LocalMachine["3. Developer's Local Machine"]
+        CLONE["1. Clone Fork Locally<br/><code>git clone ...</code>"]
+        SYNC["2. Sync Upstream Main<br/><code>git pull upstream main</code>"]
+        BRANCH["3. Create Feature Branch<br/><code>git checkout -b feat/my-feature</code>"]
+        CODE["4. Develop, Test & Verify Locally"]
+        COMMIT["5. Commit Changes<br/><code>git commit -m 'feat(...): ...'</code>"]
+        PUSH["6. Push Branch to Fork<br/><code>git push origin feat/my-feature</code>"]
+    end
+
+    subgraph ReviewProcess["4. Code Review & Production Merge"]
+        PR["7. Open Pull Request on GitHub<br/><i>(Target: UniGrid-Note:main)</i>"]
+        REVIEW{"8. Tech Lead Review<br/>(Mridul)"}
+        FIX["9. Developer pushes requested fixes"]
+        MERGE["10. Approved & Merged into main!"]
+    end
+
+    MAIN -->|Developer clicks 'Fork'| FORK
+    FORK -->|git clone| CLONE
+    CLONE --> SYNC
+    SYNC --> BRANCH
+    BRANCH --> CODE
+    CODE --> COMMIT
+    COMMIT --> PUSH
+    PUSH -->|Pushed to your fork| FORK
+    FORK -->|Contribute -> Open PR| PR
+    PR --> REVIEW
+    REVIEW -- "Changes Requested" --> FIX
+    FIX -->|Auto updates PR| PR
+    REVIEW -- "Approved" --> MERGE
+    MERGE -->|Live in Production| MAIN
+```
+
+---
+
+## 3. Initial Setup: Forking & Cloning
 
 Our repository uses the **Fork & Pull Request** workflow to guarantee maximum safety and isolate development from production.
 
@@ -49,7 +98,7 @@ cd Universal_Note_Unigrid
 
 ---
 
-## 3. Configuring Upstream Sync
+## 4. Configuring Upstream Sync
 
 To ensure your local workspace stays updated with changes merged into the main organization repository, configure an `upstream` remote:
 
@@ -74,7 +123,7 @@ git push origin main
 
 ---
 
-## 4. Branching Workflow
+## 5. Branching Workflow
 
 Every feature, bug fix, or documentation update must be developed in its own isolated branch.
 
@@ -101,7 +150,7 @@ Use clear, lowercase branch names with a designated prefix:
 
 ---
 
-## 5. Commit Message Standards (Conventional Commits)
+## 6. Commit Message Standards (Conventional Commits)
 
 We follow the **Conventional Commits** specification. Clear commit messages make debugging and auditing straightforward.
 
@@ -128,7 +177,7 @@ We follow the **Conventional Commits** specification. Clear commit messages make
 
 ---
 
-## 6. Opening a Pull Request (PR)
+## 7. Opening a Pull Request (PR)
 
 Once your code is written and verified locally:
 
@@ -150,7 +199,7 @@ git push -u origin <type>/<short-description>
 
 ---
 
-## 7. Code Review & Merging Process
+## 8. Code Review & Merging Process
 
 1. **Review Requirement**: Every PR must be reviewed by the Tech Lead or a designated peer reviewer before merging.
 2. **Addressing Feedback**:
@@ -168,7 +217,7 @@ git push -u origin <type>/<short-description>
 
 ---
 
-## 8. Code Continuity & Knowledge Sharing
+## 9. Code Continuity & Knowledge Sharing
 
 ### What Happens If You Leave the Project?
 To ensure your team members can immediately take over your work without confusion:
@@ -183,7 +232,7 @@ To ensure your team members can immediately take over your work without confusio
 
 ---
 
-## 9. Troubleshooting & Git FAQs
+## 10. Troubleshooting & Git FAQs
 
 ### Q1: My PR has merge conflicts with `main`. How do I resolve it?
 Sync your local branch with upstream `main` and resolve conflicts locally:
