@@ -1,0 +1,110 @@
+.browse-page {
+    padding-top: 2rem;
+    padding-bottom: var(--spacing-16);
+}
+
+.browse-back-nav {
+    display: flex;
+    align-items: center;
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.browse-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.65rem 1.4rem;
+    background: rgba(6, 24, 22, 0.85);
+    border: 1px solid rgba(31, 214, 138, 0.25);
+    border-radius: var(--radius-full);
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.browse-back-btn:hover {
+    background: rgba(31, 214, 138, 0.18);
+    border-color: #1fd68a;
+    color: #1fd68a;
+    transform: translateX(-4px);
+    box-shadow: 0 6px 18px rgba(31, 214, 138, 0.3);
+}
+
+.browse-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: var(--spacing-12);
+}
+
+.browse-header h1 {
+    margin-bottom: var(--spacing-2);
+}
+
+.filter-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+}
+
+.browse-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing-6);
+}
+
+.section-container {
+    margin-bottom: var(--spacing-16);
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    margin-bottom: var(--spacing-8);
+    font-size: 1.25rem;
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: var(--spacing-4);
+}
+
+.mb-12 {
+    margin-bottom: 3rem;
+}
+
+.loading-state, .no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 6rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-4);
+}
+
+.no-results {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: var(--radius-lg);
+    border: 1px dashed var(--border-light);
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+    .browse-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-4);
+    }
+}
