@@ -9,6 +9,10 @@
   border-top: none;
   border-left: none;
   border-right: none;
+  background: rgba(3, 13, 13, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(31, 214, 138, 0.12);
 }
 
 .navbar-content {
@@ -18,17 +22,70 @@
   height: 100%;
 }
 
-.navbar-logo {
+/* Logo hover group: shows SG logo, reveals STUDENTGO on cursor hover */
+.navbar-logo-hover-group {
   display: flex;
   align-items: center;
-  gap: var(--spacing-3);
-  font-size: 1.75rem;
-  font-weight: 700;
+  gap: 12px;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  user-select: none;
 }
 
-.logo-text {
-  color: var(--text-primary);
-  letter-spacing: -0.03em;
+.navbar-logo-hover-group:hover {
+  background: rgba(31, 214, 138, 0.08);
+}
+
+.sg-logo-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.navbar-logo-hover-group:hover .sg-logo-badge {
+  transform: scale(1.08);
+}
+
+.sg-badge-icon {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(31, 214, 138, 0.4));
+}
+
+/* Hover reveal effect for StudentGo text */
+.sg-hover-text {
+  font-family: 'Orbitron', 'Inter', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 900;
+  letter-spacing: 2.5px;
+  white-space: nowrap;
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateX(-10px);
+  transition: max-width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.35s ease,
+              transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.navbar-logo-hover-group:hover .sg-hover-text {
+  max-width: 250px;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.text-white-part {
+  color: #e6f7ec;
+}
+
+.text-green-part {
+  color: #1fd68a;
+  text-shadow: 0 0 15px rgba(31, 214, 138, 0.5);
 }
 
 .navbar-links {
@@ -51,9 +108,9 @@
 
 .nav-link:hover {
   color: #ffffff;
-  background: rgba(235, 106, 76, 0.15);
+  background: rgba(31, 214, 138, 0.18);
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(235, 106, 76, 0.2);
+  box-shadow: 0 4px 14px rgba(31, 214, 138, 0.25);
 }
 
 .nav-link:active {
@@ -61,14 +118,14 @@
 }
 
 .nav-link.active {
-  color: #ffffff;
+  color: #030d0d;
   background: var(--accent-primary);
-  box-shadow: 0 0 20px rgba(235, 106, 76, 0.4);
+  box-shadow: 0 0 20px rgba(31, 214, 138, 0.5);
   animation: activePulse 2s infinite;
 }
 
 @keyframes activePulse {
-  0% { box-shadow: 0 0 10px rgba(235, 106, 76, 0.3); }
-  50% { box-shadow: 0 0 25px rgba(235, 106, 76, 0.6); }
-  100% { box-shadow: 0 0 10px rgba(235, 106, 76, 0.3); }
+  0% { box-shadow: 0 0 10px rgba(31, 214, 138, 0.3); }
+  50% { box-shadow: 0 0 25px rgba(31, 214, 138, 0.6); }
+  100% { box-shadow: 0 0 10px rgba(31, 214, 138, 0.3); }
 }

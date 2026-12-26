@@ -16,9 +16,9 @@
 }
 
 .dropzone {
-    border: 2px dashed rgba(235, 106, 76, 0.4);
+    border: 2px dashed rgba(62, 207, 142, 0.4);
     border-radius: var(--radius-md);
-    background: rgba(235, 106, 76, 0.05);
+    background: rgba(62, 207, 142, 0.05);
     padding: var(--spacing-12) var(--spacing-6);
     text-align: center;
     transition: all 0.3s;
@@ -27,7 +27,7 @@
 
 .dropzone:hover {
     border-color: var(--accent-primary);
-    background: rgba(235, 106, 76, 0.1);
+    background: rgba(62, 207, 142, 0.1);
 }
 
 .drop-icon {
@@ -95,14 +95,14 @@
 }
 
 .custom-select-trigger:hover {
-    border-color: rgba(235, 106, 76, 0.4);
+    border-color: rgba(62, 207, 142, 0.4);
     background: rgba(255, 255, 255, 0.03);
 }
 
 .custom-select-trigger.active {
     border-color: var(--accent-primary);
-    background: rgba(235, 106, 76, 0.05);
-    box-shadow: 0 0 20px rgba(235, 106, 76, 0.1);
+    background: rgba(62, 207, 142, 0.05);
+    box-shadow: 0 0 20px rgba(62, 207, 142, 0.1);
 }
 
 .custom-options {
@@ -145,7 +145,7 @@
 }
 
 .custom-option:hover {
-    background: rgba(235, 106, 76, 0.1);
+    background: rgba(62, 207, 142, 0.1);
     color: var(--text-primary);
     padding-left: 1.25rem;
 }

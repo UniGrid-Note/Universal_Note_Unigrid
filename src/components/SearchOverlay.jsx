@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Search, X, BookOpen, FileText, Loader2, ArrowRight } from 'lucide-react';
+import { Search, X, Loader2, ArrowRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { courseData } from '../data/courses';
 import { supabase } from '../utils/supabaseClient';
@@ -115,7 +115,7 @@ export default function SearchOverlay({ isOpen, onClose }) {
                     {!query.trim() ? (
                         <div className="search-empty-state">
                             <SparklesIcon />
-                            <p>Type anything to search the NoteMate archive</p>
+                            <p>Type anything to search the StudentGo archive</p>
                         </div>
                     ) : searching ? (
                         <div className="search-loading">

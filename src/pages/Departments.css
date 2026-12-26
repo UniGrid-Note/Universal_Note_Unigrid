@@ -20,12 +20,12 @@
 .dept-card:hover {
   transform: translateY(-4px) scale(1.02);
   box-shadow: var(--shadow-glow);
-  border-color: rgba(235, 106, 76, 0.4);
+  border-color: rgba(62, 207, 142, 0.4);
   background: rgba(255, 255, 255, 0.03);
 }
 
 .dept-icon-wrapper {
-  background: rgba(235, 106, 76, 0.1);
+  background: rgba(62, 207, 142, 0.1);
   padding: 12px;
   border-radius: 12px;
   display: flex;

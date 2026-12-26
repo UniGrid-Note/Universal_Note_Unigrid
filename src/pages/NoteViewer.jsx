@@ -1,18 +1,16 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, useNavigate, useLocation, Link } from 'react-router-dom';
+import { useNavigate, useLocation, Link } from 'react-router-dom';
 import { ChevronLeft, FileText, Loader2, BookOpen, ArrowRight } from 'lucide-react';
 import { supabase } from '../utils/supabaseClient';
 import NoteCard from '../components/NoteCard';
 import './NoteViewer.css';
 
 export default function NoteViewer() {
-    const { id } = useParams();
     const navigate = useNavigate();
     const location = useLocation();
     const queryParams = new URLSearchParams(location.search);
     const fullTitle = queryParams.get('title') || "Study Materials";
     const dept = queryParams.get('dept') || "";
-    const type = queryParams.get('type') || "note";
 
     const [notes, setNotes] = useState([]);
     const [loading, setLoading] = useState(true);
@@ -33,7 +31,7 @@ export default function NoteViewer() {
             });
             fetchCourseNotes(currentCode);
         }
-    }, [fullTitle, dept]);
+    }, [fullTitle, dept, currentCode, currentTitle]);
 
     const fetchCourseNotes = async (targetCode) => {
         setLoading(true);

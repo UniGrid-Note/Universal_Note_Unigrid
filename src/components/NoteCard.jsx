@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
-import { Download, FileText, Eye, Printer, BookOpen, ArrowRight } from 'lucide-react';
+import { Download, FileText, Eye, Printer } from 'lucide-react';
 import './NoteCard.css';
 
-export default function NoteCard({ id, title, dept, fileUrl, studentName: propStudentName, batch: propBatch, facultyName: propFacultyName }) {
+export default function NoteCard({ title, dept, fileUrl, studentName: propStudentName, batch: propBatch, facultyName: propFacultyName }) {
     // Universal Metadata Extraction Engine
     let cleanTitle = title;
     let studentName = propStudentName || '';

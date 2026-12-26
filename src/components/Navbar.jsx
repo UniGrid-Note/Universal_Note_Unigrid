@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
 import { Upload, Search, Bot, Menu, Info } from 'lucide-react';
-import logoImage from '../assets/NOTEMATE-01.png';
+import sgLogoImg from '../assets/sg-logo.webp';
 import './Navbar.css';
 
 export default function Navbar({ onSearchClick, onMenuClick }) {
@@ -9,10 +9,21 @@ export default function Navbar({ onSearchClick, onMenuClick }) {
   return (
     <nav className="navbar glass-panel">
       <div className="container navbar-content">
-        <Link to="/" className="navbar-logo" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px' }} onClick={() => { if (window.location.pathname === '/') window.scrollTo({ top: 0, behavior: 'smooth' }); }}>
-          <img src={logoImage} alt="Notemate Logo" style={{ height: '40px', width: 'auto' }} />
-          <span className="logo-text text-gradient" style={{ fontSize: '1.4rem', fontWeight: '800', letterSpacing: '1px' }}>NOTEMATE</span>
+        <Link 
+          to="/" 
+          className="navbar-logo-hover-group"
+          onClick={() => { if (window.location.pathname === '/') window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+        >
+          {/* Logo container showing ONLY SG initially, sliding/expanding to reveal STUDENTGO on cursor hover */}
+          <div className="sg-logo-badge">
+            <img src={sgLogoImg} alt="SG Logo" className="sg-badge-icon" />
+          </div>
+          <span className="sg-hover-text">
+            <span className="text-white-part">STUDENT</span>
+            <span className="text-green-part">GO</span>
+          </span>
         </Link>
+
         <div className="navbar-links">
           <Link to="/upload" className={`nav-link ${location.pathname === '/upload' ? 'active' : ''}`} title="Upload Materials">
             <Upload size={22} />

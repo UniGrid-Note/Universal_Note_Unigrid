@@ -5,8 +5,8 @@ import Home from './pages/Home';
 import Browse from './pages/Browse'; /* Used for /search */
 import Upload from './pages/Upload';
 import NoteViewer from './pages/NoteViewer';
+import Login from './pages/Login';
 
-import MenuPage from './pages/Menu';
 import AIAssistance from './pages/AIAssistance';
 import Information from './pages/Information';
 import Footer from './components/Footer';
@@ -49,6 +49,7 @@ function App() {
           <Route path="/departments/:type" element={<Departments />} />
           <Route path="/ai-assistance" element={<AIAssistance />} />
           <Route path="/information" element={<Information />} />
+          <Route path="/login" element={<Login />} />
         </Routes>
       </main>
       <Footer />

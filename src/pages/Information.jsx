@@ -1,113 +1,133 @@
 import React from 'react';
 import { 
-  Info, 
-  Globe, 
-  Facebook, 
-  Instagram, 
-  Linkedin, 
-  Github, 
-  Heart, 
   Rocket, 
-  ShieldCheck,
-  Target
+  ShieldCheck, 
+  Target, 
+  BookOpen, 
+  Share2, 
+  Users, 
+  Sparkles, 
+  GraduationCap 
 } from 'lucide-react';
-import nazmulImg from '../assets/nazmul.png';
-import mridulImg from '../assets/Untitled design.png';
-import seuLogo from '../assets/image.png';
+import sgLogo from '../assets/sg-logo.webp';
 import './Information.css';
 
 export default function Information() {
-    const founders = [
+    const studentBenefits = [
         {
-            name: "Nazmul Hossain",
-            role: "Co-Founder",
-            dept: "CSE-70",
-            id: "2025100000141",
-            image: nazmulImg,
-            socials: {
-                globe: "#",
-                facebook: "https://www.facebook.com/share/1WtyCW219R/",
-                instagram: "https://www.instagram.com/brown_cyanide/",
-                linkedin: "https://www.linkedin.com/in/nazmul-hossain-344514361/",
-                github: "https://github.com/nazmulhossain250"
-            }
+            icon: BookOpen,
+            title: "Centralized Academic Archive",
+            desc: "Say goodbye to scattered drive links and missing lecture slides. StudentGo organizes notes, lab reports, assignments, question banks, and syllabi by curriculum."
         },
         {
-            name: "Mahmudul Hasan Mridul",
-            role: "Co-Founder",
-            dept: "IPE - BUTEX",
-            image: mridulImg,
-            socials: {
-                globe: "https://mahmudulhasanmridul.netlify.app/",
-                facebook: "https://www.facebook.com/mahmudulhasan.mridul01",
-                instagram: "https://www.instagram.com/mustard_slevalion/",
-                linkedin: "https://www.linkedin.com/in/mahmudul-hasan-mridul1/",
-                github: "https://github.com/mridulhasan13"
-            }
+            icon: Users,
+            title: "Peer-to-Peer Learning",
+            desc: "Learn from top students across semesters and departments. Compare study methodologies, lecture takeaways, and exam preparation strategies."
+        },
+        {
+            icon: Share2,
+            title: "Open Knowledge Sharing",
+            desc: "Effortlessly upload and preserve your own notes to build a permanent legacy that helps junior students and peers excel."
+        },
+        {
+            icon: Sparkles,
+            title: "Smart AI Study Assistance",
+            desc: "Built-in intelligent AI tools assist with summarizing complex notes, explaining difficult lecture concepts, and preparing for exams."
+        },
+        {
+            icon: GraduationCap,
+            title: "Universal University Support",
+            desc: "Designed to serve university students across disciplines—from Engineering and Computer Science to Business, Law, Pharmacy, and Arts."
+        },
+        {
+            icon: ShieldCheck,
+            title: "Student-Verified Resources",
+            desc: "Community-driven content quality ensures you access accurate, exam-relevant, and syllabus-aligned academic materials."
+        }
+    ];
+
+    const pillars = [
+        {
+            icon: Rocket,
+            title: "The Vision",
+            desc: "To democratize higher education learning by providing every university student with instant, free, and unrestricted access to quality study resources."
+        },
+        {
+            icon: ShieldCheck,
+            title: "Reliability & Permanence",
+            desc: "A secure, continuous digital repository that safeguards valuable course notes, lab guides, and question papers for future generations."
+        },
+        {
+            icon: Target,
+            title: "Student Empowerment",
+            desc: "Created for students, by students. StudentGo thrives on mutual collaboration, academic excellence, and community mentorship."
         }
     ];
 
     return (
         <div className="info-page animate-fade-in">
-            {/* Mission Hero Section */}
+            {/* Hero Section: Just the floating pure SG logo word, no box wrapper */}
             <section className="info-hero container">
-                <div className="hero-logo-box animate-float">
-                    <img src={seuLogo} alt="SEU Logo" className="hero-logo" />
+                <div className="hero-logo-container">
+                    <img src={sgLogo} alt="StudentGo Logo" className="hero-pure-sg-logo animate-pure-float" />
                 </div>
-                <h1 className="hero-title">Academic <span className="text-gradient">Integrity</span></h1>
-                <p className="hero-subtitle">Notemate is more than a resource hub—it's a movement to democratize learning and centralize academic excellence at Southeast University.</p>
+                <h1 className="hero-title">
+                    Empowering <span className="text-gradient">University Students</span>
+                </h1>
+                <p className="hero-subtitle">
+                    StudentGo is a comprehensive, student-friendly academic ecosystem built to democratize study materials, streamline note-sharing, and elevate exam preparation for university students worldwide.
+                </p>
+            </section>
+
+            {/* Core Mission Pillars with generous top spacing */}
+            <section className="mission-section container">
+                <div className="info-section-header">
+                    <h2 className="info-section-title">
+                        Our <span className="text-gradient">Mission</span>
+                    </h2>
+                </div>
+                <div className="mission-grid">
+                    {pillars.map((pillar, idx) => {
+                        const Icon = pillar.icon;
+                        return (
+                            <div key={idx} className="mission-card glass-panel">
+                                <Icon size={36} className="mission-icon" />
+                                <h3>{pillar.title}</h3>
+                                <p>{pillar.desc}</p>
+                            </div>
+                        );
+                    })}
+                </div>
             </section>
 
             <div className="section-divider container"></div>
 
-            {/* The "Why" Section */}
-            <section className="mission-section container">
-                <div className="mission-grid">
-                    <div className="mission-card glass-panel">
-                        <Rocket size={32} className="mission-icon" />
-                        <h3>The Vision</h3>
-                        <p>To provide every SEU student with instant, free, and high-quality access to the collective knowledge of our community.</p>
-                    </div>
-                    <div className="mission-card glass-panel">
-                        <ShieldCheck size={32} className="mission-icon" />
-                        <h3>Reliability</h3>
-                        <p>A secure, persistent database ensures your contributions are preserved for future generations of SEU scholars.</p>
-                    </div>
-                    <div className="mission-card glass-panel">
-                        <Target size={32} className="mission-icon" />
-                        <h3>Community</h3>
-                        <p>Built by SEU students, for SEU students. Notemate thrives on the spirit of mutual academic support.</p>
-                    </div>
+            {/* How University Students Benefit */}
+            <section className="benefits-section container">
+                <div className="info-section-header">
+                    <h2 className="info-section-title">
+                        Why Students <span className="text-gradient">Love StudentGo</span>
+                    </h2>
+                    <p className="info-section-subtitle">
+                        Everything you need to boost your GPA, save study hours, and collaborate with your peers in one modern platform.
+                    </p>
                 </div>
-            </section>
 
-            {/* Founders Section */}
-            <section className="founders-section container">
-                <h2 className="section-title">Founders <span className="text-gradient">Legacy</span></h2>
-                <div className="founders-grid">
-                    {founders.map((founder, idx) => (
-                        <div key={idx} className="founder-card glass-panel animate-fade-in-up">
-                            <div className="founder-image-wrapper">
-                                <img src={founder.image} alt={founder.name} className="founder-image" />
-                                <div className="founder-image-glow"></div>
-                            </div>
-                            <div className="founder-details">
-                                <h3 className="founder-name">{founder.name}</h3>
-                                <p className="founder-role">{founder.role}</p>
-                                <div className="founder-meta">
-                                    <span className="founder-dept">{founder.dept}</span>
-                                    {founder.id && <span className="founder-id">ID: {founder.id}</span>}
+                <div className="benefits-grid">
+                    {studentBenefits.map((benefit, idx) => {
+                        const Icon = benefit.icon;
+                        return (
+                            <div key={idx} className="benefit-card glass-panel animate-fade-in" style={{ animationDelay: `${idx * 80}ms` }}>
+                                <div className="benefit-icon-wrapper">
+                                    <Icon size={26} className="benefit-icon" />
                                 </div>
-                                <div className="founder-socials">
-                                    <a href={founder.socials.globe} target="_blank" rel="noreferrer"><Globe size={18} /></a>
-                                    <a href={founder.socials.facebook} target="_blank" rel="noreferrer"><Facebook size={18} /></a>
-                                    <a href={founder.socials.instagram} target="_blank" rel="noreferrer"><Instagram size={18} /></a>
-                                    <a href={founder.socials.linkedin} target="_blank" rel="noreferrer"><Linkedin size={18} /></a>
-                                    <a href={founder.socials.github} target="_blank" rel="noreferrer"><Github size={18} /></a>
+                                <div className="benefit-body">
+                                    <h3 className="benefit-title">{benefit.title}</h3>
+                                    <p className="benefit-desc">{benefit.desc}</p>
                                 </div>
                             </div>
-                        </div>
-                    ))}
+                        );
+                    })}
                 </div>
             </section>
         </div>

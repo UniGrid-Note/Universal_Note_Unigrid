@@ -125,7 +125,7 @@
 
 .search-course-item:hover {
     background: rgba(255, 255, 255, 0.05);
-    border-color: rgba(235, 106, 76, 0.3);
+    border-color: rgba(62, 207, 142, 0.3);
     transform: translateX(5px);
 }
 
@@ -136,7 +136,7 @@
 }
 
 .course-dept-tag {
-    background: rgba(235, 106, 76, 0.1);
+    background: rgba(62, 207, 142, 0.1);
     color: var(--accent-primary);
     padding: 2px 8px;
     border-radius: 4px;

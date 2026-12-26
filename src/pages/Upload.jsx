@@ -75,7 +75,7 @@ export default function Upload() {
             const fileName = `${Math.random().toString(36).slice(2, 9)}_${Date.now()}.${fileExt}`;
             const filePath = `${selectedDept}/${selectedType}/${fileName}`;
 
-            const { data: storageData, error: storageError } = await supabase.storage
+            const { error: storageError } = await supabase.storage
                 .from('notes-bucket')
                 .upload(filePath, selectedFile);
 
@@ -90,7 +90,7 @@ export default function Upload() {
             // 3. (Optional) Final Formatted Filename: Note Title - Student Name (Batch) - Faculty Name
             const finalFormattedTitle = `${noteTitle} - ${userName} (${selectedBatch}) - ${facultyName}`;
             
-            const { data, error } = await supabase
+            const { error } = await supabase
                 .from('notes')
                 .insert([
                     {
@@ -133,7 +133,7 @@ export default function Upload() {
         <div className="upload-page container animate-fade-in">
             <div className="upload-header text-center">
                 <h1 className="text-gradient">Share Knowledge</h1>
-                <p className="subtitle">Contribute to the Southeast University digital library.</p>
+                <p className="subtitle">Contribute to the StudentGo digital library for all students.</p>
             </div>
 
             <div className="upload-form-container glass-panel">

@@ -1,12 +1,12 @@
-import React, { useState, useEffect } from 'react';
-import { useLocation, Link } from 'react-router-dom';
-import { Filter, Loader2, BookOpen, FileText } from 'lucide-react';
+import React from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
+import { BookOpen, ArrowLeft } from 'lucide-react';
 import NoteCard from '../components/NoteCard';
-import { supabase } from '../utils/supabaseClient';
 import { courseData } from '../data/courses';
 import './Browse.css';
 
 export default function Browse() {
+    const navigate = useNavigate();
     const location = useLocation();
     const queryParams = new URLSearchParams(location.search);
     const selectedType = queryParams.get('type') || 'note';
@@ -17,6 +17,18 @@ export default function Browse() {
 
     return (
         <div className="browse-page container animate-fade-in">
+            {/* Back Navigation Bar */}
+            <div className="browse-back-nav">
+                <button 
+                    onClick={() => navigate(-1)} 
+                    className="browse-back-btn glass-panel"
+                    title="Go back"
+                >
+                    <ArrowLeft size={18} />
+                    <span>Back</span>
+                </button>
+            </div>
+
             <div className="browse-header">
                 <div>
                     <h1>{selectedDept} {selectedType.charAt(0).toUpperCase() + selectedType.slice(1).replace('-', ' ')}s</h1>
@@ -25,7 +37,7 @@ export default function Browse() {
             </div>
 
             <div className="browse-content">
-                {/* Official Curriculum Directory (Always visible) */}
+                {/* Official Curriculum Directory */}
                 <div className="section-container">
                     <h2 className="section-title"><BookOpen size={20} className="text-gradient" /> {selectedDept} Curriculum Directory</h2>
                     <div className="browse-grid">
@@ -35,7 +47,7 @@ export default function Browse() {
                                     key={`curriculum-${index}`} 
                                     id={`curriculum-${index}`} 
                                     title={course} 
-                                    isPlaceholder={true} // New prop for visual differentiation
+                                    isPlaceholder={true}
                                     dept={selectedDept}
                                 />
                             ))

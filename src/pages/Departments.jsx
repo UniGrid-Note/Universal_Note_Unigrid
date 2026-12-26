@@ -1,10 +1,11 @@
 import React from 'react';
-import { useParams, Link } from 'react-router-dom';
-import { Cpu, Zap, Scissors, Building, TrendingUp, BookOpen, Edit, Briefcase, Scale, FlaskConical, Monitor } from 'lucide-react';
+import { useParams, Link, useNavigate } from 'react-router-dom';
+import { Cpu, Zap, Scissors, Building, TrendingUp, BookOpen, Edit, Briefcase, Scale, FlaskConical, Monitor, ArrowLeft } from 'lucide-react';
 import './Departments.css';
 
 export default function Departments() {
   const { type } = useParams();
+  const navigate = useNavigate();
 
   // Format type for display (e.g., 'question-bank' -> 'Question Bank')
   const displayTitle = type 
@@ -26,8 +27,21 @@ export default function Departments() {
   ];
 
   return (
-    <div className="departments-page animate-fade-in" style={{ paddingTop: '2.5rem', paddingBottom: '0rem' }}>
+    <div className="departments-page animate-fade-in" style={{ paddingTop: '2rem', paddingBottom: '2rem' }}>
       <div className="container">
+        
+        {/* Back Navigation Button */}
+        <div style={{ marginBottom: '1.5rem' }}>
+          <button 
+            onClick={() => navigate(-1)} 
+            className="browse-back-btn glass-panel"
+            title="Go back"
+          >
+            <ArrowLeft size={18} />
+            <span>Back</span>
+          </button>
+        </div>
+
         <div style={{ textAlign: 'center', margin: '0 auto 2rem auto', maxWidth: '700px' }}>
           <h1 className="hero-title" style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>
             Select Department for <span className="text-gradient">{displayTitle}</span>
@@ -48,11 +62,11 @@ export default function Departments() {
                 style={{ animationDelay: `${index * 50}ms`, textDecoration: 'none' }}
               >
                 <div className="dept-icon-wrapper">
-                  <Icon size={24} color="var(--accent-primary)" />
+                  <Icon size={28} className="dept-icon" />
                 </div>
                 <div className="dept-info">
-                  <h3>{dept.name}</h3>
-                  <p>{dept.fullName}</p>
+                  <h3 className="dept-code">{dept.name}</h3>
+                  <p className="dept-full-name">{dept.fullName}</p>
                 </div>
               </Link>
             );

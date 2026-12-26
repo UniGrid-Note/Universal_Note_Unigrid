@@ -22,7 +22,7 @@
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(235, 106, 76, 0.3), transparent);
+  background: linear-gradient(90deg, transparent, rgba(62, 207, 142, 0.3), transparent);
 }
 
 .header-content {
@@ -134,7 +134,7 @@
     content: '';
     flex: 1;
     height: 1px;
-    background: linear-gradient(90deg, rgba(235, 106, 76, 0.2), transparent);
+    background: linear-gradient(90deg, rgba(62, 207, 142, 0.2), transparent);
 }
 
 .notes-grid {

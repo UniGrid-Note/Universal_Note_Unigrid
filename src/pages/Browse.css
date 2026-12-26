@@ -1,5 +1,37 @@
 .browse-page {
+    padding-top: 2rem;
     padding-bottom: var(--spacing-16);
+}
+
+.browse-back-nav {
+    display: flex;
+    align-items: center;
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.browse-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.65rem 1.4rem;
+    background: rgba(6, 24, 22, 0.85);
+    border: 1px solid rgba(31, 214, 138, 0.25);
+    border-radius: var(--radius-full);
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.browse-back-btn:hover {
+    background: rgba(31, 214, 138, 0.18);
+    border-color: #1fd68a;
+    color: #1fd68a;
+    transform: translateX(-4px);
+    box-shadow: 0 6px 18px rgba(31, 214, 138, 0.3);
 }
 
 .browse-header {
@@ -43,8 +75,6 @@
 .mb-12 {
     margin-bottom: 3rem;
 }
-
-.loading-state, .no-results {
 
 .loading-state, .no-results {
     grid-column: 1 / -1;

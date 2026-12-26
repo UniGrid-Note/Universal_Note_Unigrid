@@ -14,8 +14,7 @@ import {
   ChevronRight,
   Info
 } from 'lucide-react';
-import seuLogo from '../assets/image.png';
-import notemateLogo from '../assets/NOTEMATE-01.png';
+import studentGoLogo from '../assets/sg-logo.webp';
 import './MenuDrawer.css';
 
 export default function MenuDrawer({ isOpen, onClose }) {
@@ -31,7 +30,7 @@ export default function MenuDrawer({ isOpen, onClose }) {
     { name: 'Credit Plan', icon: Award, path: '/departments/credit-plan', desc: 'Degree requirements' },
     { name: 'Submit Note', icon: Upload, path: '/upload', desc: 'Share your materials' },
     { name: 'Teachers Info', icon: Users, path: '/teachers', desc: 'Faculty contact details' },
-    { name: 'Mission & Info', icon: Info, path: '/information', desc: 'Our vision and founders' },
+    { name: 'Mission & Info', icon: Info, path: '/information', desc: 'Our vision & student benefits' },
   ];
 
   // Prevent background scroll when open
@@ -59,11 +58,9 @@ export default function MenuDrawer({ isOpen, onClose }) {
             style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '15px' }}
           >
             <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
-              <img src={notemateLogo} alt="Notemate" style={{ height: '30px', width: 'auto' }} />
-              <div style={{ width: '1px', height: '20px', background: 'rgba(255,255,255,0.2)' }}></div>
-              <img src={seuLogo} alt="SEU" style={{ height: '30px', width: 'auto' }} />
+              <img src={studentGoLogo} alt="StudentGo" style={{ height: '32px', width: 'auto' }} />
             </div>
-            <h2 className="drawer-title">NoteMate <span className="text-gradient">Menu</span></h2>
+            <h2 className="drawer-title">StudentGo <span className="text-gradient">Menu</span></h2>
           </Link>
           <button className="drawer-close-btn" onClick={onClose}>
             <X size={24} />
@@ -98,7 +95,7 @@ export default function MenuDrawer({ isOpen, onClose }) {
         </div>
 
         <div className="drawer-footer">
-          <p>© 2026 Notemate SEU • Premium Edition</p>
+          <p>© 2026 StudentGo • Universal Academic Platform</p>
         </div>
       </div>
     </div>

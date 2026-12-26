@@ -1,25 +1,31 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@700;900&display=swap');
 
 :root {
-  --bg-primary: #0b0f19;
-  --bg-secondary: #161b22;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
-  --accent-primary: #eb6a4c; /* Coral/Orange */
-  --accent-secondary: #7a4b41; /* Brown */
-  --accent-gradient: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
-  --danger: #ef4444;
-  --success: #10b981;
-  --border-light: rgba(255, 255, 255, 0.08);
-  --border-focus: rgba(99, 102, 241, 0.5);
-  --glass-bg: rgba(22, 27, 34, 0.6);
-  --glass-border: rgba(255, 255, 255, 0.05);
+  /* StudentGo Deep Blackish / Green Palette */
+  --bg-primary: #030d0d;        /* Deep blackish green */
+  --bg-secondary: #061816;      /* Deep dark emerald */
+  --bg-tertiary: #0b2420;
   
-  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
-  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
-  --shadow-glow: 0 0 20px rgba(99, 102, 241, 0.3);
+  --text-primary: #e6f7ec;
+  --text-secondary: #87b29a;
+  --text-muted: #4e7a64;
+  
+  --accent-primary: #1fd68a;    /* Rich electric emerald green */
+  --accent-secondary: #0f6e4a;  /* Deep rich forest green */
+  --accent-gradient: linear-gradient(135deg, #1fd68a, #0d5c3d);
+  
+  --danger: #ef4444;
+  --success: #1fd68a;
+  
+  --border-light: rgba(31, 214, 138, 0.12);
+  --border-focus: rgba(31, 214, 138, 0.6);
+  --glass-bg: rgba(6, 24, 22, 0.75);
+  --glass-border: rgba(31, 214, 138, 0.15);
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.8);
+  --shadow-glow: 0 0 25px rgba(31, 214, 138, 0.25);
   
   --radius-sm: 6px;
   --radius-md: 12px;
@@ -124,7 +130,7 @@ a:hover {
 input, select, textarea {
   width: 100%;
   padding: var(--spacing-3) var(--spacing-4);
-  background: rgba(22, 27, 34, 0.8);
+  background: rgba(6, 24, 22, 0.85);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
   color: var(--text-primary);
@@ -158,12 +164,12 @@ input::placeholder, textarea::placeholder {
 .delay-300 { animation-delay: 300ms; opacity: 0; }
 .delay-400 { animation-delay: 400ms; opacity: 0; }
 
-/* Background effects */
+/* Subtle dark ambient glows */
 .bg-glow {
   position: absolute;
-  width: 600px;
-  height: 600px;
-  background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+  width: 650px;
+  height: 650px;
+  background: radial-gradient(circle, rgba(31, 214, 138, 0.08) 0%, rgba(3, 13, 13, 0) 70%);
   top: -200px;
   left: -100px;
   border-radius: 50%;
@@ -172,9 +178,9 @@ input::placeholder, textarea::placeholder {
 }
 .bg-glow-right {
   position: fixed;
-  width: 600px;
-  height: 600px;
-  background: radial-gradient(circle, rgba(168, 85, 247, 0.1) 0%, rgba(0, 0, 0, 0) 70%);
+  width: 650px;
+  height: 650px;
+  background: radial-gradient(circle, rgba(13, 92, 61, 0.12) 0%, rgba(3, 13, 13, 0) 70%);
   bottom: -200px;
   right: -200px;
   border-radius: 50%;
